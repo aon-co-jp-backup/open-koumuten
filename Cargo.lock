@@ -3,12 +3,6 @@
 version = 4
 
 [[package]]
-name = "anyhow"
-version = "1.0.104"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "330a5ed07fa54e4702c9d6c4174f74427fc0ef6e214bbd677ae50a5099946470"
-
-[[package]]
 name = "atomic-waker"
 version = "1.1.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -711,12 +705,12 @@ dependencies = [
 name = "opencuda-blas"
 version = "0.4.1"
 dependencies = [
- "anyhow",
  "half",
  "open-cpu 0.1.0 (git+https://github.com/aon-co-jp/open-cpu)",
  "opencuda-core",
  "opencuda-shader-build",
  "rayon",
+ "rstd-anyhow",
  "tracing",
 ]
 
@@ -724,9 +718,9 @@ dependencies = [
 name = "opencuda-core"
 version = "0.4.1"
 dependencies = [
- "anyhow",
  "half",
- "thiserror 2.0.20",
+ "rstd-anyhow",
+ "rstd-thiserror",
  "tracing",
 ]
 
@@ -734,9 +728,9 @@ dependencies = [
 name = "opencuda-cpu"
 version = "0.4.1"
 dependencies = [
- "anyhow",
  "opencuda-core",
  "rayon",
+ "rstd-anyhow",
  "tracing",
 ]
 
@@ -978,9 +972,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "rstd-anyhow"
+version = "0.1.0"
+source = "git+https://github.com/aon-co-jp/RStd#dce60d99aae07fec61f98aed40cada90e35df6e0"
+
+[[package]]
 name = "rstd-thiserror"
 version = "0.1.0"
-source = "git+https://github.com/aon-co-jp/RStd#bb748fe4cae9a75ca66825cbed4669256011559e"
+source = "git+https://github.com/aon-co-jp/RStd#dce60d99aae07fec61f98aed40cada90e35df6e0"
 
 [[package]]
 name = "rustc-hash"
@@ -1580,9 +1579,9 @@ dependencies = [
 
 [[package]]
 name = "webpki-roots"
-version = "1.0.9"
+version = "1.0.10"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7dcd9d09a39985f5344844e66b0c530a33843579125f23e21e9f0f220850f22a"
+checksum = "1c1c8e20c8a38fc7d65abfe74eb7280e4aa667e8eec8bc84996d2874810748d9"
 dependencies = [
  "rustls-pki-types",
 ]
